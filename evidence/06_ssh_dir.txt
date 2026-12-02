@@ -1,0 +1,8 @@
+total 28
+drwx------  2 seeratfatima97 seeratfatima97 4096 Oct 18 19:03 .
+drwxr-x--- 15 seeratfatima97 seeratfatima97 4096 Dec  2 07:18 ..
+-rw-------  1 seeratfatima97 seeratfatima97  108 Dec  2 08:28 authorized_keys
+-rw-------  1 seeratfatima97 seeratfatima97  419 Oct 16 05:30 id_ed25519
+-rw-r--r--  1 seeratfatima97 seeratfatima97  108 Oct 16 05:30 id_ed25519.pub
+-rw-------  1 seeratfatima97 seeratfatima97 1956 Oct 18 19:03 known_hosts
+-rw-------  1 seeratfatima97 seeratfatima97 1120 Oct 18 03:08 known_hosts.old
